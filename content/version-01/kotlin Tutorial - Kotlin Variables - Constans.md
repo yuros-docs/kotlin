@@ -110,5 +110,5 @@ Konstanta `const val` di Kotlin diperlakukan sebagai nilai konstan waktu kompila
 | Interoperabilitas Java | Penuh | Dapat diakses langsung tanpa memanggil getter |
 
 ## Reference
-- W3Schools. (2026). *Kotlin Variables*. Diakses dari https://www.w3schools.com/kotlin/kotlin_variables.php
-- JetBrains. (2026). *Properties: Compile-time constants - Kotlin Documentation*. Diakses dari https://kotlinlang.org/docs/properties.html#compile-time-constants
+- JetBrains. (n.d.). *Properties—Kotlin documentation*. Retrieved December 28, 2026, from https://kotlinlang.org/docs/properties.html
+- W3Schools. (n.d.). *Kotlin variables*. Retrieved December 28, 2026, from https://www.w3schools.com/kotlin/kotlin_variables.php
