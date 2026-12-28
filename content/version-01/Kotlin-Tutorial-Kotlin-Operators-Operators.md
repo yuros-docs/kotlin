@@ -5,7 +5,6 @@ group: "kotlin"
 sorts: 30
 terms: "programing"
 owner: Andini Aida Ramadhani
-reviewer: "Sulfar0"
 description: "An explanation of the functions, types, original documentation code, and implementation of arithmetic, assignment, comparison, and logical operators in Kotlin."
 ---
 
