@@ -1,5 +1,6 @@
 | **date**       | 2026-12-27 14:02:00 +0700                                                        |
-| **title**      | Kotlin Operators                                                                 |
+|----------------|----------------------------------------------------------------------------------|
+|**title**       | Kotlin Operators                                                                 |
 | **group**      | Kotlin Tutorial                                                                  |
 | **sorts**      | 30                                                                               |
 | **terms**      | progamming                                                                       |
