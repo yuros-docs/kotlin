@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Kotlin Multidimensional Arrays"
 group: "kotlin-arrays"
 sorts: 1
@@ -10,12 +10,10 @@ description: "Dokumentasi ringkasan lengkap tentang array multidimensi di Kotlin
 
 ## General
 Array multidimensi di Kotlin adalah struktur data yang menyimpan array di dalam array lain. Jika array biasa hanya menyimpan data dalam satu baris, array multidimensi digunakan untuk data yang memiliki baris dan kolom.
-
 Untuk membuatnya di Kotlin, kita menempatkan fungsi arrayOf() di dalam fungsi arrayOf() lainnya.
 
 ## Attribute 
 Berikut beberapa atribut yang sering digunakan pada array multidimensi di Kotlin:
-
 - arrayOf(): Fungsi bawaan Kotlin untuk membuat array baru.
 - size: Properti untuk mengetahui jumlah baris atau jumlah kolom pada baris tertentu (array[0].size).
 - [baris][kolom]:Notasi indeks untuk mengakses atau mengubah elemen tertentu.
@@ -127,7 +125,7 @@ fun main(){
 - Indeksasi: Berbasis nol.
 
 ## Compability
-| Platform | Status Kompatibilitas | Keterangan
+| Platform | Status Kompatibilitas | Keterangan |
 | --- | --- | ---|
 | Java (JVM) | Kompatibel Penuh | Dapat berinteroperasi langsung dengan arrat 2S Java (T[][]). |
 | Android SDK | Kompatibel Penuh | Didukung di seluruh versi API Android yang menggunakan Kotlin. |
