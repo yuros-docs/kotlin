@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 22:45:00 +0700
 title: Kotlin Intro
-group:
-sorts: 1
+group: Kotlin
+sorts: 27
 terms: programing
 owner: Salma Talitha Hidayat
 description: An introduction to Kotlin, its uses, and reasons to use it
