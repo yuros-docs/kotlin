@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "Kotlin While Loop"
 group: "kotlin"
-sorts: 1
+sorts: 52
 terms: "programming"
 owner: Sinta Nurjannah 
 description: "Dokumentasi ringkasan materi perulangan while dan do..while di Kotlin beserta contoh kode dan output-nya"
