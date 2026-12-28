@@ -5,7 +5,7 @@ group: "kotlin"
 sorts: 52
 terms: "programming"
 owner: Sinta Nurjannah 
-description: "Dokumentasi ringkasan materi perulangan while dan do..while di Kotlin beserta contoh kode dan output-nya"
+description: "Summary documentation of while and do..while loops in Kotlin along with code examples and output"
 ---
 
 ## General
