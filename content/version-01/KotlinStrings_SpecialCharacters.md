@@ -3,7 +3,7 @@ date: 2026-12-28
 title: "Kotlin Special Characters"
 group: "Kotlin"
 sorts: 37
-terms: "programing"
+terms: "programming"
 owner: Syifa Nayla Putri
 description: "Dokumentasi karakter khusus dan raw string pada Kotlin"
 ---
@@ -26,7 +26,7 @@ description: "Dokumentasi karakter khusus dan raw string pada Kotlin"
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Menampilkan tanda kutip.
 
@@ -43,7 +43,7 @@ Output:
 Buku "Laskar Pelangi" tersedia.
 ```
 
-### code snipet 2
+### code snippet 2
 
 Membuat baris baru.
 
@@ -60,7 +60,7 @@ Perpustakaan
 Kampus
 ```
 
-### code snipet 3
+### code snippet 3
 
 Merapikan kolom dengan tab.
 
@@ -78,7 +78,7 @@ Kode	Judul
 A01	    Kamus
 ```
 
-### code snipet 4
+### code snippet 4
 
 Menampilkan garis miring terbalik dan tanda dolar.
 
@@ -99,7 +99,7 @@ Halo, Syifa
 Halo, $nama
 ```
 
-### code snipet 5
+### code snippet 5
 
 Menulis teks banyak baris dengan *raw string*.
 
@@ -142,7 +142,7 @@ Silakan isi daftar hadir.
 | Pembatas *string* biasa | `"..."` |
 | Pembatas *raw string* | `"""..."""` |
 
-## Compability
+## Compatibility
 
 | Teknologi | Perbandingan dengan Kotlin |
 |---|---|
