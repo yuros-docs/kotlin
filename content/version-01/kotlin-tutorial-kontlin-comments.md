@@ -9,19 +9,19 @@ description: "Guide to using single-line (//) and multi-line (/* */) comments in
 ---
 ## General
 Komentar adalah catatan di dalam kode untuk menjelaskan maksud program agar lebih mudah dibaca. Komentar juga bisa dipakai untuk menonaktifkan sementara sebagian kode saat mencoba cara lain.
-
+ 
 **Komentar satu baris** diawali dua garis miring (`//`). Semua teks setelah `//` sampai akhir baris diabaikan Kotlin dan tidak dijalankan. Komentar ini bisa ditulis di atas baris kode atau di ujung baris kode.
-
+ 
 **Komentar banyak baris** diawali `/*` dan ditutup `*/`. Semua teks di antara kedua tanda itu diabaikan. Cocok untuk penjelasan yang panjang (blok komentar).
-
-## Attributes
+ 
+## Attribute
 | Bentuk | Penulisan | Cakupan |
 |---|---|---|
 | Satu baris | `// teks` | Sampai akhir baris |
 | Banyak baris | `/* teks */` | Antara tanda pembuka dan penutup |
-
+ 
 Informasi tambahan (di luar halaman sumber): Kotlin membolehkan komentar `/* */` bersarang, dan `/** */` dipakai untuk dokumentasi KDoc.
-
+ 
 ## Example
 **1. Komentar di atas kode**
 ```kotlin
@@ -51,18 +51,18 @@ println("Langkah 2")
 */
 println("Langkah 3")
 ```
-
-## Security dan Privacy
+ 
+## Security and Privacy
 Komentar tidak dijalankan, tetapi tetap terbaca oleh siapa pun yang memegang kode sumber. Jangan menulis kata sandi, kunci API, atau data pribadi di komentar.
-
+ 
 ## Technical Summary
 Komentar diabaikan oleh kompiler sehingga tidak memengaruhi jalannya program.
-
-## Specification
+ 
+## Spesifications
 Tidak ada spesifikasi teknis khusus di halaman sumber.
-
-## Compatibility
+ 
+## Compability
 Berlaku di Kotlin pada semua targetnya (JVM, Android, JavaScript, Native). Gaya `//` dan `/* */` juga dikenal di Java, C, dan JavaScript.
-
-## Referensi
+ 
+## Reference
 W3Schools, *Kotlin Comments*: https://www.w3schools.com/kotlin/kotlin_comments.php
