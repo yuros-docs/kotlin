@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29T15:42:00+07:00
-title: "Kotlin Syntax Statements"
-group: "Kotlin"
-sorts: 42
+date: 2026-12-30T00:13:00+07:00
+title: "HTML Elements Code Challenge"
+group: "HTML"
+sorts: 28
 terms: "programing"
 owner: Ayu Kamila
-descriptions: "Understanding Statements in Kotlin, how programs execute instructions sequentially, and the use of newlines and semicolons."
+description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples." 
 ---
 
 ## General
