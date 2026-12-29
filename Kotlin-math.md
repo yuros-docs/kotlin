@@ -1,11 +1,12 @@
-| **date**       | 2026-12-27 20:17:00 +0700                                                       |
-|----------------|---------------------------------------------------------------------------------|
-| **title**      | Kotlin Math                                                                     |
-| **group**      | Kotlin Tutorial                                                                 |
-| **sorts**      | 28                                                                              |
-| **terms**      | progamming                                                                      |
-| **owner**      | Kayla Muthmainnah                                                               |
-| **description**| Complete Translation and Documentation regarding built-in Mathematical Functions|
+---
+date: 2026-12-27T20:17:00+07:00
+title: "Kotlin Math"
+group: "Kotlin Tutorial"
+sorts: 28
+terms: ["programming"]
+owner: ["Kayla Muthmainnah"]
+description: "Complete Translation and Documentation regarding built-in Mathematical Functions"
+---
 
 ## General
 Di bab Operator, Anda menghitung dengan '+', '-', '*', '/', dan '%'. Untuk tugas lain, Kotlin menyediakan fungsi matematika bawaan (*built-in math functions*).
@@ -33,10 +34,6 @@ Tanda * mengimpor semua isi paket kotlin.math.
 ## Attribute
 Berikut adalah fungsi-fungsi matematika pada halaman *Kotlin Math* 
 
-| ## Attribute
-
-Berikut adalah fungsi-fungsi matematika pada halaman *Kotlin Math* W3Schools (semuanya kecuali `maxOf()` dan `minOf()` memerlukan `import kotlin.math.*`):
-
 | Nama Fungsi / Konstanta | Deskripsi                                           |
 |------------------------ |-----------------------------------------------------|
 | `maxOf(a, b)`           | Untuk mengembalikan nilai tertinggi dari `a` dan `b`|
@@ -51,70 +48,72 @@ Berikut adalah fungsi-fungsi matematika pada halaman *Kotlin Math* W3Schools (se
 
 ## Example
 
-### code snipet 1
+### code snippet 1
+
 Mencari nilai tertinggi dan terendah dengan `maxOf()` dan `minOf()`:
+
 ```kotlin
 println(maxOf(5, 10)) // 10
 println(minOf(5, 10)) // 5
+```
 
-### code snipet 2
+### code snippet 2
 
-Mencari akar kuadrat dengan sqrt() dan mengimpor kotlin.math.*:
+Mencari akar kuadrat dengan `sqrt()` dan mengimpor `kotlin.math.*`:
 
-'''Kotlin
+```kotlin
 import kotlin.math.*
 
 fun main() {
   println(sqrt(64.0)) // 8.0
 }
+```
 
-### code snipet 3
+### code snippet 3
 
-Mencari nilai absolut dengan abs():
+Mencari nilai absolut dengan `abs()`:
 
-'''Kotlin
-
+```kotlin
 println(abs(-4.7)) // 4.7
 println(abs(-7))   // 7
-code snipe 4
+```
 
-### code snipet 4
+### code snippet 4
 
-Pembulatan angka desimal dengan round(), ceil(), dan floor():
+Pembulatan angka desimal dengan `round()`, `ceil()`, dan `floor()`:
 
-'''Kotlin
-
+```kotlin
 println(round(4.6)) // 5.0
 println(ceil(4.2))  // 5.0
 println(floor(4.8)) // 4.0
-code snipe 5
+```
 
-### code snipet 5
+### code snippet 5
 
-Menghitung pangkat dengan pow() dan luas lingkaran menggunakan konstanta PI:
+Menghitung pangkat dengan `pow()` dan luas lingkaran menggunakan konstanta `PI`:
 
-'''Kotlin
-
+```kotlin
 val base = 2.0
 println(base.pow(3)) // 8.0
 
 val radius = 3.0
 val area = PI * radius * radius
 println(area)
+```
 
-### Security and Privacy
+## Security and Privacy
 Fungsi matematika di paket kotlin.math dieksekusi sepenuhnya di memori lokal tanpa koneksi jaringan. Pastikan input numerik divalidasi (misalnya menghindari angka negatif pada sqrt() yang dapat menghasilkan NaN).
 
-### Technical Summary
+## Technical Summary
 - Impor paket: maxOf() dan minOf() tersedia tanpa impor tambahan. sqrt, abs, round, ceil, floor, pow, dan PI memerlukan import kotlin.math.*.
 - Tipe data: sqrt() menerima Double atau Float. Pada pow(), angka yang dipangkatkan harus Double atau Float, sedangkan pangkatnya boleh Int.
 
-### Spesification
+## Specification
 - Bahasa pemrograman: Kotlin
 - Paket standar: kotlin.math
 - Tipe data utama: Int, Double, Float
 
-### Compability
+## Compatibility
 
 | Teknologi / Platform     | Status Kompatibilitas | 	Keterangan
 |--------------------------|-----------------------|-------------------------------------|
@@ -122,6 +121,6 @@ Fungsi matematika di paket kotlin.math dieksekusi sepenuhnya di memori lokal tan
 | Android Studio           | Kompatibel penuh      | Mendukung seluruh fungsi kotlin.math|
 | W3Schools Online Compiler| Kompatibel Penuh      | Dapat langsung dijalankan di browser|
 
-Reference
+## Reference
 W3Schools. (2026). Kotlin Math. W3Schools. https://www.w3schools.com/kotlin/kotlin_math.php
 
