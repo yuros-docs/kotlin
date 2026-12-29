@@ -61,7 +61,6 @@ Halo, Sari (OOP)
 ```
 
 ###  code snipet 2
-
 **Class dan object: Fruit**
 
  class adalah cetakan, sedangkan object adalah wujud nyata (*instance*) dari cetakan itu. `Fruit` adalah class; Apple, Banana, dan Mango adalah object.
@@ -89,7 +88,6 @@ Mango
 ```
 
 ###  code snipet 3
-
 **Object mewarisi properti dan fungsi class: Car**
 
 setiap object yang dibuat memiliki semua properti dan fungsi dari class-nya, tetapi nilai datanya bisa berbeda.
