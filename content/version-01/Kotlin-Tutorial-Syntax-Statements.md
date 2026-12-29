@@ -7,6 +7,7 @@ terms: "programing"
 owner: Ayu Kamila
 descriptions: "Understanding Statements in Kotlin, how programs execute instructions sequentially, and the use of newlines and semicolons."
 ---
+
 ## General
 Dalam pemrograman, statement merupakan intruksi yang diberikan kepada komputer untuk dijalankan. Sebuah program biasanya tersusun dari satu atau beberapa statement yang mengatur tindakan apa saja yang harus dilakukan oleh komputer. 
 Pada Kotlin, intruksi ditulis didalam fungsi main(). Ketika program dijalankan, statement yang berada di dalam fungsi tersebut akan dieksekusi. 
