@@ -1,6 +1,6 @@
 ---
 date: 2026-12-30T00:13:00+07:00
-title: "Kotlin Statements"
+title: "Kotlin Syntax Statements"
 group: "Kotlin"
 sorts: 42
 terms: "programing"
