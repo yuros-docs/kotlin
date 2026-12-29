@@ -3,8 +3,8 @@ date: 2026-12-27T20:17:00+07:00
 title: "Kotlin Math"
 group: "Kotlin Tutorial"
 sorts: 28
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "Complete Translation and Documentation regarding built-in Mathematical Functions"
 ---
 
