@@ -4,24 +4,24 @@ title: "kotlin while loop"
 group: "kotlin"
 sorts: 52
 terms: "programming"
-owner: Sinta Nurjannah 
+owner: "sinta-nurjannah"
 description: "Summary documentation of while and do..while loops in Kotlin along with code examples and output"
 ---
 
 ## General
 
-Perulangan adalah mekanisme dalam programan yang memungkinkan kita menjalankan suatu blok kode secara berulang selama kondisi yang ditentukan masih bernilai benar (`true`). Fitur ini sangat berguna karena dapat menghemat waktu penulisan kode, meminimalkan risiko kesalahan (*error*), serta membuat struktur program menjadi lebih rapi dah mudah dibaca.
+Perulangan adalah mekanisme dalam pemrograman yang memungkinkan kita menjalankan suatu blok kode secara berulang selama kondisi yang ditentukan masih bernilai benar (`true`). Fitur ini sangat berguna karena dapat menghemat waktu penulisan kode, meminimalkan risiko kesalahan (*error*), serta membuat struktur program menjadi lebih rapi dan mudah dibaca.
 
-Di kotlin, terdapat dua benruk utama untuk perulangan berbasis kondisi:
-- **`while` loop**: Memeriksa kondisi terlebih dahulu sebelum menjalankan blok kode. Selama kondisi bernilai `true`, kode di dalam blok akan terus dieksekusi hingga kondisi berubah menjadi `falses`.
+Di Kotlin, terdapat dua bentuk utama untuk perulangan berbasis kondisi:
+- **`while` loop**: Memeriksa kondisi terlebih dahulu sebelum menjalankan blok kode. Selama kondisi bernilai `true`, kode di dalam blok akan terus dieksekusi hingga kondisi berubah menjadi `false`.
 - **`do..while` loops**: variasi dari `while` loop yang menjalankan blok kode **minimal satu kali terlebih dahulu** sebelum memeriksa kebenaran kondisi. Setelah eksekusi pertama, perulangan akan terus dilanjutkan selama kondisi masih bernilai `true`.
 
 ## Attribute
 - **Bahasa**: Kotlin
 - **Topik**: Control Flow (`while` dan `do..while` loop)
-- **Komponen Uatam**:
+- **Komponen Utama**:
   - Kata kunci: `while`, `do`
-  - Kondisi:Ekspresi boolean (`true` / `false`)
+  - Kondisi: Ekspresi boolean (`true` / `false`)
   - Variabel kontrol: Menggunakan `var` agar nilainya dapat diperbarui (misalnya `++`, `--`, `+=`)
   - Blok kode: Dibatasi dengan kurung kurawal `{ ... }`
 
@@ -35,7 +35,7 @@ fun main(){
     println("Mulai dalam: $waktu")
     waktu--
   }
-  pintln("Berangkat!")
+  println("Berangkat!")
 }
 ```
 
@@ -135,16 +135,16 @@ Angka: 3
 - **Bahasa Pemrograman**: Kotlin
 - **Tipe Struktur Kontrol**: Conditional Loop (`while`, `do..while`)
 - **Tipe Kondisi**: Boolean (harus bernilai `true` atau `false`, tidak dapat menggunakan angka seperti `1` atau `0`)
-- **Kompleksitas Waktu**: bergantung pada jumlah iterasi hingga kondiai bernilai `false`
+- **Kompleksitas Waktu**: bergantung pada jumlah iterasi hingga kondisi bernilai `false`
 
-## Compability
+## Compatibility
 | Platform | Status Dukungan | Keterangan
 | --- | --- | --- |
-| Kortlin/JVM | Didukung | Berjalan penuh pada Java Virtual Machine |
+| Kortlin/ JVM | Didukung | Berjalan penuh pada Java Virtual Machine |
 | Kotlin/JS | Didukung | Dikompilasi menjadi JavaScript standar |
 | Kotlin/Native | Didukung | Berjalan pada target iOS, Linux, Windows, dan macOS tanpa VM | 
 | Kotlin/Wasm | Didukung | Mendukung kompilasi ke WebAssembly |
 
 ## Reference 
-- JetaBrains. (n.d). *Conditions and loops - kotlin documentation*. Diakses pada 28 Desember 2026 dari https://kotlinlang.org/docs/control-flow.html
-- W3School. (n.d). *Kotlin While Loop*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/kotlin/kotlin_while_loop.php
+- JetBrains. (n.d). *Conditions and loops - kotlin documentation*. Diakses pada 28 Desember 2026 dari https://kotlinlang.org/docs/control-flow.html
+- W3Schools. (n.d). *Kotlin While Loop*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/kotlin/kotlin_while_loop.php
