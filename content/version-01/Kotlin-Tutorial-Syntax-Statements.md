@@ -1,7 +1,7 @@
 ---
 date: 2026-12-30T00:13:00+07:00
 title: "Kotlin Statements"
-group: "HTML"
+group: "Kotlin"
 sorts: 28
 terms: "programing"
 owner: Ayu Kamila
