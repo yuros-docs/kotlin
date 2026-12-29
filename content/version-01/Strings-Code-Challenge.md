@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:30:00+07:00
+date: 2026-12-30T06:43:00+07:00
 title: "Tantangan Kode String Kotlin"
 group: "Kotlin"
 sorts: 1
@@ -171,7 +171,7 @@ Hello, Guest
 
 Pada contoh tersebut, karena variabel `name` berisi String kosong, fungsi `ifEmpty()` mengembalikan teks `"Guest"`.
 
-## Attributes
+## Attribute
 
 Kotlin memiliki beberapa properti dan fungsi String yang dapat digunakan untuk mengolah teks.
 
@@ -346,7 +346,7 @@ Ringkasan materi:
 - `ifEmpty()` memberikan nilai pengganti jika String kosong.
 - `println()` digunakan untuk menampilkan teks ke terminal.
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -362,7 +362,7 @@ Ringkasan materi:
 | Fungsi Utama | `main()` |
 | Dokumentasi Resmi | https://kotlinlang.org/docs/strings.html |
 
-## Compatibility
+## Compability
 
 String Template dan fungsi String merupakan bagian dari fitur dasar Kotlin dan tersedia pada lingkungan Kotlin modern.
 
