@@ -3,7 +3,7 @@ date: 2026-12-28T20:00:00+07:00
 title: "Nested Loops"
 group: "Kotlin"
 sorts: 14
-terms: "programing"
+terms: "kotlin for loop"
 owner: "Divania Choirunnisa"
 description: "explains nested loops in Kotlin, including how inner and outer loops work, how to calculate loop iterations, and how to use nested loops to create multiplication tables."
 ---
