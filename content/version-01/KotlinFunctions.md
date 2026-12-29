@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Kotlin Functions"
-group: ""
+group: "Kotlin"
 sorts: 1
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
