@@ -2,10 +2,10 @@
 date: 2026-12-26T09:00:00+07:00
 title: "Kotlin Multidimensional Arrays"
 group: "kotlin-arrays"
-sorts: 1
+sorts: 3
 terms: "programming"
 owner: Sinta Nurjannah
-description: "Dokumentasi ringkasan lengkap tentang array multidimensi di Kotlin beserta contoh kode sederhana"
+description: "A complete overview documentation about multidimensional arrays in Kotlin along with simple code examples."
 ---
 
 ## General
