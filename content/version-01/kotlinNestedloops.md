@@ -143,7 +143,12 @@ Tidak ada pembahasan khusus dalam halaman ini
 
 ## Compability
 
-Tidak ada pembahasan khusus dalam halaman ini
+**Aspek** | **Keterangan**
+----------|---------------
+Sintaks | Kotlin `for loop` 
+Library tambahan | Tidak diperlukan
+
+Perulangan bersarang (nested loops) tetap kompatibel dengan sintaks dasar tanpa perlu library tambahan.
 
 ## Reference
 
