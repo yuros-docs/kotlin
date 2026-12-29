@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T08:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "Kotlin Sort Arrays"
 group: "kotlin"
 sorts: 4
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "A guide on sorting numeric and string array elements in ascending and descending order in Kotlin using sort(), sortDescending(), and sorted()."
 ---
 
