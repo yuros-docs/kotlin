@@ -108,7 +108,7 @@ Fungsi matematika di paket kotlin.math dieksekusi sepenuhnya di memori lokal tan
 - Impor paket: maxOf() dan minOf() tersedia tanpa impor tambahan. sqrt, abs, round, ceil, floor, pow, dan PI memerlukan import kotlin.math.*.
 - Tipe data: sqrt() menerima Double atau Float. Pada pow(), angka yang dipangkatkan harus Double atau Float, sedangkan pangkatnya boleh Int.
 
-## Specifications
+## Spesifications
 - Bahasa pemrograman: Kotlin
 - Paket standar: kotlin.math
 - Tipe data utama: Int, Double, Float
