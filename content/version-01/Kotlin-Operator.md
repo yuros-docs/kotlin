@@ -1,11 +1,12 @@
-|**date**        | 2026-12-27 14:02:00 +0700                                                        |
-|----------------|----------------------------------------------------------------------------------|
-|**title**       | Kotlin Operators                                                                 |
-| **group**      | Kotlin Tutorial                                                                  |
-| **sorts**      | 30                                                                               |
-| **terms**      | progamming                                                                       |
-|**owner**       | Kayla Muthmainnah                                                                |
-|**description** | Translation of Operators in the Kotlin Progamming Language                       |
+---
+date: 2026-12-27T14:02:00+07:00
+title: "Kotlin Operators"
+group: "Kotlin Tutorial"
+sorts: 30
+terms: "programming"
+owner: "Kayla Muthmainnah"
+description: "Translation of Operators in the Kotlin Programming Language"
+---
 
 ## General
 
@@ -14,8 +15,6 @@ Operator menjalankan operasi pada variabel dan nilai. Nilai yang diolah disebut 
 | Operand | Operator | Operand |
 |---------|----------|---------|
 |   100   |     +    |    50   |
-
-
 
 Kotlin punya beberapa kelompok operator Utama:
 - **Operator Aritmatika (*Arithmetic operators*):** untuk menghitung operasi matematika umum.
@@ -41,62 +40,68 @@ Berikut ini adalah atribut atau daftar simbol operator aritmatika dasar dalam Ko
 
 Berikut ini adalah contoh penggunaan operator dan penyelesaian tantangan kode 
 
-### code snipet 1
-Menjumlahkan dua angka
-'''kotlin
+### code snippet 1
+
+Menjumlahkan dua angka:
+
+```kotlin
 var x = 100 + 50
+```
 
-### code snipet 2 
-Operator + dapat digunakan untuk menjumlahkan variabel dengan nilai atau  dengan variabel lain:
+### code snippet 2
 
-Kotlin 
+Operator `+` dapat digunakan untuk menjumlahkan variabel dengan nilai atau dengan variabel lain:
 
+```kotlin
 var sum1 = 100 + 50      // 150 (100 + 50)
 var sum2 = sum1 + 250    // 400 (150 + 250)
 var sum3 = sum2 + sum2   // 800 (400 + 400)
+```
 
-### code snipet 3 
-Operator penugasan = memberikan nilai 10 ke variabel x.
+### code snippet 3
 
-Kotlin
+Operator penugasan `=` memberikan nilai `10` ke variabel `x`:
 
+```kotlin
 var x = 10
+```
 
-### code snipet 4
-Operator penugasan pemjumlahan (+=) untuk mnambahkan suatu nilai ke sebuah variabel:
+### code snippet 4
 
-Kotlin
+Operator penugasan penjumlahan (`+=`) untuk menambahkan suatu nilai ke sebuah variabel:
 
+```kotlin
 var x = 10
 x += 5
+```
 
-### code snipet 5
+### code snippet 5
+
 Contoh penggunaan operator aritmatika lainnya seperti pengurangan, perkalian, dan modulus:
 
-Kotlin
-
+```kotlin
 var x = 10
 var y = 3
-println(x - y) //  7
-println(x * y) //  30
-println(x % y) //  1
+println(x - y) // 7
+println(x * y) // 30
+println(x % y) // 1
+```
 
 ## Security and Privacy
 Kotlin menjalankan operasi aritmatika dan penugasan di memori lokal, dan operasi itu sendiri tidak mengirim data ke luar. Saat membangun aplikasi, waspadai dua hal:
-
-Integer overflow: hasil yang melewati batas Int akan berputar (wrap around) ke nilai yang salah tanpa memunculkan error. Pakai Long untuk angka besar.
-Pembagian dengan nol: pada bilangan bulat, / dan % dengan pembagi nol melempar ArithmeticException. Periksa input pengguna sebelum menghitung.
+- Integer overflow: hasil yang melewati batas Int akan berputar (wrap around) ke nilai yang salah tanpa memunculkan error. Pakai Long untuk angka besar.
+- Pembagian dengan nol: pada bilangan bulat, / dan % dengan pembagi nol melempar ArithmeticException. Periksa input pengguna sebelum menghitung.
 
 ## Technical Summary
 - Operand dan operator: ekspresi operasi menghubungkan nilai atau variabel (operand) dengan simbol operasi (operator).
 - Prioritas operator (precedence): Kotlin menghitung perkalian, pembagian, dan sisa bagi sebelum penjumlahan dan pengurangan.
 
-## Spesification
+## Specification
 - Bahasa pemrograman: Kotlin
 - Tipe data umum: Int, Long, Float, Double, Boolean
 - Platform: JVM, Android, Kotlin Multiplatform, atau kompilator online seperti W3Schools Kotlin Compiler
 
-## Compability
+## Compatibility
 
 | Teknologi/platform       | Status Kompatibilitas | Keterangan                                          |
 |--------------------------|-----------------------|-----------------------------------------------------|
