@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-28
 title: "Kotlin Variables"
 group: "Kotlin"
-sorts: 1
+sorts: 47
 terms: "programing"
 owner: Syifa Nayla Putri
 description: "Dokumentasi dasar variabel pada Kotlin beserta contoh penerapannya"
