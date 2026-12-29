@@ -9,7 +9,7 @@ description: "introduces Kotlin syntax, including the main() function, the fun k
 ---
 
 ## General
-## Sintaks Kotlin
+### Sintaks Kotlin
 Di bab sebelumnya, kita membuat file Kotlin dengan nama `Main.kt`, dan kita menggunakan kode pada contoh untuk menampilkan "Hello World" di layar:
 **Contoh:**
 
