@@ -83,10 +83,10 @@ Tidak ada pembahasan khusus pada halaman ini.
 
 ## Compability
 
-**Fitur** | **Kompatibilitas**
-----------|------------------
-main() tanpa parameter | Kompatibel sejak Kotlin 1.3
-main(args: Array< String >) | Tetap kompatibel setelah Kotlin 1.3
+| **Fitur** | **Kompatibilitas** |
+| ----------|------------------ |
+| main() tanpa parameter | Kompatibel sejak Kotlin 1.3 |
+| main(args: Array< String >) | Tetap kompatibel setelah Kotlin 1.3 |
 
 ## Reference
 
