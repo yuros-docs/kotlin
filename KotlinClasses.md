@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Kotlin Classes and Objects"
-group: ""
-sorts: 1
+group: "Kotlin"
+sorts: 61
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Dokumentasi dasar class dan object dalam Kotlin, meliputi pembuatan class, property, pembuatan objek, dan penggunaan beberapa objek dari satu class."
