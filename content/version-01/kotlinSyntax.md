@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Syntax"
 group: "Kotlin"
 sorts: 43
-terms: "Kotlin syntax"
-owner: Divania Choirunnisa
+terms: "programming"
+owner: "Divania-Choirunnisa"
 description: "introduces Kotlin syntax, including the main() function, the fun keyword, println() function, curly braces, and main function parameters."
 ---
 
