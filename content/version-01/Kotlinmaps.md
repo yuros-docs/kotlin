@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "Kotlin Maps"
 group: "Kotlin Collections"
 sorts: 57
-terms: "programing"
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan Map pada Kotlin beserta contoh kode dan outputnya"
 ---
