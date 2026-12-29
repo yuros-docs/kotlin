@@ -2,10 +2,10 @@
 date: 2026-12-30T00:13:00+07:00
 title: "Kotlin Statements"
 group: "Kotlin"
-sorts: 28
+sorts: 42
 terms: "programing"
 owner: Ayu Kamila
-description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples." 
+description: "Understanding Statements in Kotlin, how programs execute instructions sequentially, and the use of newlines and semicolons" 
 ---
 
 ## General
