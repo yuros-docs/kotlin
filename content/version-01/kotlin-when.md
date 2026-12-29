@@ -3,9 +3,9 @@ date: 2026-12-25T09:55:00+07:00
 title: "Kotlin When"
 group: "Kotlin"
 sorts: 49
-terms: "programing"
+terms: "programming"
 owner: Rio Surya Saputra
-description: "Percabangan dengan when di Kotlin"
+description: "Branching with `when` in Kotlin"
 ---
 
 ## General
