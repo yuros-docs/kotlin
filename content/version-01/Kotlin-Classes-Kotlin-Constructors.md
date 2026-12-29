@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T05:30:00+07:00
 title: "Kotlin Constructors"
 group: "Kotlin Classes"
 sorts: 62
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "A practical guide to using primary constructors, init blocks, and secondary constructors when initializing class instances in Kotlin."
 ---
