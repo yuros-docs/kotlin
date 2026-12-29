@@ -2,7 +2,7 @@
 date: 2026-12-24T09:00:00+07:00
 title: "Kotlin Functions"
 group: "Kotlin"
-sorts: 1
+sorts: 17
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Dokumentasi dasar fungsi dalam bahasa pemrograman Kotlin, meliputi pengertian, atribut, parameter, nilai balik, contoh penggunaan, keamanan, dan kompatibilitas."
