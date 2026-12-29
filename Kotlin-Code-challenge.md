@@ -1,11 +1,13 @@
-| **date**       | 2026-12-27 19:36:00 +0700                                    |
-|----------------|--------------------------------------------------------------|
-| **title**      | Kotlin Operators Code Challenge                              |
-| **group**      | Kotlin Tutorial                                              |
-| **sorts**      | 31                                                           |
-| **terms**      | progamming                                                   |
-| **owner**      | Kayla Muthmainnah                                            |
-| **description**| Translation of the Code Challenge for the Kotlin Operators   |
+---
+date: 2026-12-27T19:36:00+07:00
+title: "Kotlin Operators Code Challenge"
+group: "Kotlin Tutorial"
+sorts: 31
+terms: "programming"
+owner: "Kayla Muthmainnah"
+description: "Translation of the Code Challenge for the Kotlin Operators"
+---
+
 
 ## General
 ## Tantangan: Hitung Total Biaya Barang (Calculate the Total Cost of an Item)
@@ -21,7 +23,7 @@ Kerjakan langkah berikut di dalam main():
 
 Tips: Pakai operator + untuk menjumlahkan dua nilai.
 
-## Atribute
+## Attribute
 
 | Komponen Kode | Peran / fungsi                                                             |
 |---------------|----------------------------------------------------------------------------|
@@ -34,11 +36,11 @@ Tips: Pakai operator + untuk menjumlahkan dua nilai.
 
 ## Example
 
-## Code  snipet 1
+### code snippet 1
+
 Kode awal (Editor) yang diberikan pada halaman tantangan:
 
-Kotlin 
-
+```kotlin
 fun main() {
   // Buat itemPrice di sini
 
@@ -48,44 +50,53 @@ fun main() {
 
   // Cetak sum di sini
 }
+```
 
-## code snipet 2
+### code snippet 2
+
 Solusi lengkap untuk menyelesaikan tantangan:
 
+```kotlin
 fun main() {
   val itemPrice = 50
   val shippingCost = 10
   val sum = itemPrice + shippingCost
   println(sum)
 }
+```
 
-## code snipet 3
+### code snippet 3
+
 Hasil keluaran (Output) yang ditampilkan saat kode solusi dijalankan:
 
-Plaintext
-
+```plaintext
 60
+```
 
-## code snipet 4
-Alternatif solusi menggunakan var (apabila nilai variabel nantinya perlu diubah):
+### code snippet 4
 
+Alternatif solusi menggunakan `var` (apabila nilai variabel nantinya perlu diubah):
+
+```kotlin
 fun main() {
   var itemPrice = 50
   var shippingCost = 10
   var sum = itemPrice + shippingCost
   println(sum)
 }
+```
 
-## code snipet 5
-Alternatif mencetak langsung hasil operasi tanpa menyimpan ke variabel sum (untuk eksperimen):
+### code snippet 5
 
-Kotlin
+Alternatif mencetak langsung hasil operasi tanpa menyimpan ke variabel `sum` (untuk eksperimen):
 
+```kotlin
 fun main() {
   val itemPrice = 50
   val shippingCost = 10
   println(itemPrice + shippingCost)
 }
+```
 
 ## Security and Privacy
 Kode ini tidak memproses data pribadi dan tidak membuka koneksi jaringan. Lokasi eksekusinya bergantung pada alat yang Anda pakai, dan kompilator online bisa mengirim kode ke server mereka. Jangan tempel kata sandi atau data sensitif di sana.
@@ -95,12 +106,13 @@ Kode ini tidak memproses data pribadi dan tidak membuka koneksi jaringan. Lokasi
 - Fungsi main(): titik masuk (entry point) program Kotlin.
 - Evaluasi ekspresi: Kotlin menghitung itemPrice + shippingCost, menyimpan 60 ke sum, lalu println(sum) mencetaknya.
 
-## Spesification
+## Specification
 - Bahasa pemrograman: Kotlin
 - Tipe data: Int, hasil inferensi tipe (type inference)
 - Platform: W3Schools Online Kotlin Compiler atau JVM
 
-## Compability
+## Compatibility
+
 | Teknologi / platform              | Status Kompabilitas  | Keterangan                                       |
 |-----------------------------------|----------------------|--------------------------------------------------|
 | W3Schools Online Compiler         | Kompatibel penuh     | Dapat langsung diuji melalui tombol Check Code   |
