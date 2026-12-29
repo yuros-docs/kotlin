@@ -36,8 +36,7 @@ Semua contoh dikompilasi dan dijalankan dengan Kotlin 2.2.21 (JVM, Java 21).
 ###  code snipet 1
 
 **Prosedural dibandingkan OOP**
-
-**Parafrase:** pemrograman prosedural berfokus pada fungsi yang mengolah data secara terpisah. OOP menggabungkan data dan fungsi ke dalam satu objek.
+ pemrograman prosedural berfokus pada fungsi yang mengolah data secara terpisah. OOP menggabungkan data dan fungsi ke dalam satu objek.
 
 ```kotlin
 // Prosedural: data dan fungsi terpisah
