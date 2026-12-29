@@ -5,7 +5,7 @@ group: "Kotlin"
 sorts: 1
 terms: "programming, Kotlin, string, string template"
 owner: "Maulana Malik Ibrahim"
-description: "Dokumentasi dasar penggunaan String dan String Template pada Kotlin melalui contoh program pesan sapaan."
+description: "Basic documentation on the use of Strings and String Templates in Kotlin through a greeting message program example.."
 ---
 
 ## General
