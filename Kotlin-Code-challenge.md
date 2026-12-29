@@ -8,7 +8,6 @@ owner: "Kayla Muthmainnah"
 description: "Translation of the Code Challenge for the Kotlin Operators"
 ---
 
-
 ## General
 ## Tantangan: Hitung Total Biaya Barang (Calculate the Total Cost of an Item)
 
