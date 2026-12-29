@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-29T20:31:00+07:00
 title: "Kotlin String Template: Membuat Pesan Sapaan"
 group: "Kotlin"
 sorts: 1
