@@ -1,13 +1,12 @@
 ---
-date: 2026-12-28 22:26:00 +0700
-title: Kotlin Statements
-group: Kotlin
+date: 2026-12-29T15:42:00+07:00
+title: "Kotlin Syntax Statements"
+group: "Kotlin"
 sorts: 42
-terms: programing
+terms: "programing"
 owner: Ayu Kamila
-description: Understanding Statements in Kotlin, how programs execute instructions sequentially, and the use of newlines and semicolons
+descriptions: "Understanding Statements in Kotlin, how programs execute instructions sequentially, and the use of newlines and semicolons."
 ---
-
 ## General
 Dalam pemrograman, statement merupakan intruksi yang diberikan kepada komputer untuk dijalankan. Sebuah program biasanya tersusun dari satu atau beberapa statement yang mengatur tindakan apa saja yang harus dilakukan oleh komputer. 
 Pada Kotlin, intruksi ditulis didalam fungsi main(). Ketika program dijalankan, statement yang berada di dalam fungsi tersebut akan dieksekusi. 
