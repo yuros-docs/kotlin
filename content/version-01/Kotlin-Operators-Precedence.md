@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 09:00:00 +0700
 tittle: "Kotln Operator Precedence"
 Group: "Kotln"
 sorts: 32
