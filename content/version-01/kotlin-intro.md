@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 22:45:00 +0700
+date: 2026-12-27T22:45:00+07:00
 title: Kotlin Intro
 group: Kotlin
 sorts: 27
