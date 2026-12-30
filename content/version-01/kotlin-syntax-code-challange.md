@@ -22,16 +22,66 @@ Kotlin Syntax adalah aturan penulisan kode, program kotlin menggunakan fungsi ``
 
 ## Example
 ###  code snipet 1
+```kotlin
     fun main() {
         println("Selamat pagi!")
     }
 output: Selamat pagi!
+```
 
 ###  code snipet 2
+```kotlin
     fun main(args: Array<String>) {
         println("Jadwal keberangkatan bus")
     }
 output: Jadwal keberangkatan bus
+```
+
+###  code snipet 3
+```kotlin
+    ffun main() {
+    println("Buku favorite 2026")
+    println("DDC EDISI 23")
+}
+
+Output:
+Buku favorite 2026
+DDC EDISI 23
+```
+
+###  code snipet 4
+```kotlin
+    un main() {
+    val name = "Jay"
+    println(name)
+}
+Output:
+Jay
+```
+
+###  code snipet 5
+```kotlin
+    fun main() {
+        val age = 18
+        println("Umur: $age")
+}
+Output:
+Umur: 18
+```
+
+## Security and Privacy
+Kotlin Syntax membahas aturan dasar penulisan kode dan struktur program. Materi ini tidak membahas aspek keamanan dan privasi secara khusus.
+
+## Technical Summary
+Kotlin Syntax menjelaskan dasar penulisan program menggunakan bahasa Kotlin. Materi mencakup penggunaan fungsi `main()` sebagai titik awal program, kata kunci `fun` untuk mendeklarasikan fungsi, tanda kurung kurawal untuk membatasi kode, serta penggunaan `println()` untuk menampilkan output.
+
+## Spesifications
+Tidak terdapat spesifikasi teknis khusus yang dijelaskan dalam materi Kotlin Syntax Code Challenge.
+
+## Compability
+| Teknologi | Kompatibilitas |
+|---|---|
+| - | Tidak dibahas secara khusus dalam materi |
 
 ## Reference
 W3Schools. (n.d.). Kotlin syntax code challenge. Retrieved 28 December 2026, from https://www.w3schools.com/kotlin/kotlin_challenges_syntax.php
