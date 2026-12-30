@@ -9,7 +9,9 @@ description: "Translation of the Code Challenge for the Kotlin Operators"
 ---
 
 ## General
-## Tantangan: Hitung Total Biaya Barang (Calculate the Total Cost of an Item)
+Tantangan ini bertujuan untuk menguji pemahaman penggunaan operator dasar aritmatika, penugasan, dan prioritas operator dalam Kotlin melalui kasus nyata menghitung total biaya pembelian suatu barang (*Calculate the Total Cost of an Item*). Tantangan ini mencakup perhitungan subtotal dari harga satuan dan jumlah barang, penerapan persentase diskon, penambahan pajak, hingga menghasilkan nilai total akhir.
+
+## Challenge: Calculate the Total Cost of an Item
 
 **Uji pemahaman Anda tentang operator Kotlin lewat tantangan singkat ini.**
 
@@ -105,7 +107,7 @@ Kode ini tidak memproses data pribadi dan tidak membuka koneksi jaringan. Lokasi
 - Fungsi main(): titik masuk (entry point) program Kotlin.
 - Evaluasi ekspresi: Kotlin menghitung itemPrice + shippingCost, menyimpan 60 ke sum, lalu println(sum) mencetaknya.
 
-## Specification
+## Specifications
 - Bahasa pemrograman: Kotlin
 - Tipe data: Int, hasil inferensi tipe (type inference)
 - Platform: W3Schools Online Kotlin Compiler atau JVM
