@@ -90,8 +90,15 @@ fun main() {
 - Target Aplikasi: Mobile (Android), Web, Server-side, Data Science.
 
 ## Compability
-- Kompatibel penuh dengan bahasa dan *library* Java.
-- Berjalan di berbagai sistem operasi/platform: Windows, Mac, Linux, Raspberry Pi, dan lainnya.
+
+| Komponen / Platform | Status / Kompatibilitas | Keterangan |
+| :--- | :---: | :--- |
+| Bahasa & library Java | Kompatibel penuh | Didukung penuh sesuai ekosistem dan standar Java. |
+| Windows | Kompatibel | Berjalan pada sistem operasi/platform ini. |
+| macOS | Kompatibel | Berjalan pada sistem operasi/platform ini. |
+| Linux | Kompatibel | Berjalan pada sistem operasi/platform ini. |
+| Raspberry Pi | Kompatibel | Berjalan pada sistem operasi/platform ini. |
+| Platform lainnya | Kondisional | Bergantung pada ketersediaan runtime/target OS yang digunakan. |
 
 ## Reference
 - W3Schools. (n.d.). Kotlin print numbers. W3Schools. [(https://www.w3schools.com/kotlin/kotlin_statements.php)]
