@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:31:00+07:00
+date: 2026-12-30T18:19:00+07:00
 title: "Kotlin String Template: Membuat Pesan Sapaan"
 group: "Kotlin"
 sorts: 1
@@ -138,7 +138,7 @@ Hello, John
 
 ---
 
-## Attributes
+## Attribute
 
 Bagian ini berisi karakteristik dan elemen yang digunakan dalam dokumentasi:
 
@@ -275,13 +275,13 @@ Untuk tantangan sapaan yang hanya menggunakan nama contoh seperti `"John"`, poin
 
 ---
 
-## Specifications
+## Spesifications
 
 Bagian ini tidak ada, karena dokumentasi membahas fitur bahasa Kotlin, bukan sebuah halaman atau produk dengan spesifikasi perangkat keras maupun layanan tersendiri.
 
 ---
 
-## Compatibility
+## Compability
 
 String dan *string template* merupakan fitur dasar bahasa Kotlin dan dapat digunakan pada berbagai target Kotlin. Detail pustaka dan lingkungan eksekusi dapat berbeda menurut target.
 
