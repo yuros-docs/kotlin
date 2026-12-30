@@ -115,11 +115,12 @@ Fungsi matematika di paket kotlin.math dieksekusi sepenuhnya di memori lokal tan
 
 ## Compability
 
-| Teknologi / Platform     | Status Kompatibilitas | 	Keterangan
-|--------------------------|-----------------------|-------------------------------------|
-| JVM / Java	           | Kompatibel penuh	   | Tersedia di pustaka standar Kotlin  |
-| Android Studio           | Kompatibel penuh      | Mendukung seluruh fungsi kotlin.math|
-| W3Schools Online Compiler| Kompatibel Penuh      | Dapat langsung dijalankan di browser|
+| Teknologi / Platform | Status Kompatibilitas | Keterangan |
+| :--- | :--- | :--- |
+| JVM / Java | Kompatibel penuh | Tersedia di pustaka standar Kotlin |
+| Android Studio | Kompatibel penuh | Mendukung seluruh fungsi `kotlin.math` |
+| W3Schools Online Compiler | Kompatibel penuh | Dapat langsung dijalankan di browser |
+
 
 ## Reference
 W3Schools. (2026). Kotlin Math. W3Schools. https://www.w3schools.com/kotlin/kotlin_math.php
