@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 09:00:00 +0700
-tittle: "Kotln Operator Precedence"
-Group: "Kotln"
+date: 2026-12-27T09:00:00+07:00
+title: "Kotlin Operator Precedence"
+group: "Kotlin"
 sorts: 32
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -127,13 +127,13 @@ fun main() {
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specifications tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
