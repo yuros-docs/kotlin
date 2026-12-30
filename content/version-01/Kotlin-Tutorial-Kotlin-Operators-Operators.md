@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T08:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "Kotlin Operators"
 group: "kotlin"
 sorts: 30
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "An explanation of the functions, types, original documentation code, and implementation of arithmetic, assignment, comparison, and logical operators in Kotlin."
 ---
 
