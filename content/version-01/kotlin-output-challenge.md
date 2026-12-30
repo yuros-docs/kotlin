@@ -1,11 +1,11 @@
 ---
-date: "2026-12-27T09:00:00+07:00"
+date: 2026-12-27T09:00:00+07:00
 title: "Kotlin Output Code Challenge"
 group: "Kotlin"
 sorts: 33
 terms: "programing"
 owner: "Kaesya Nursyafitri"
-descriptor: "Exercise on displaying output in Kotlin"
+description: "Exercise on displaying output in Kotlin"
 ---
 ## General
 Tantangan *Print Name and Age* melatih otput Kotlin di dalam `main()`:
@@ -19,7 +19,7 @@ fun main() {
 // Print your age here
 }
 ```
-## Atribut
+## Attribute
 - `println()`: menampilkan teks dan pindah baris
 - `print()`: menampilkan teks tanpa pindah baris
 - `\n`: baris baru
