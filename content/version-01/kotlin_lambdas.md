@@ -4,7 +4,8 @@ title: "Kotlin Lambdas"
 group: "Kotlin"
 sorts: 54
 terms: "programming"
-owner: Bella Safana Azzahara
+owner: 
+- "Bella Safana Azzahara"
 description: "An explanation of lambda expressions in Kotlin, including their definition, syntax, parameters, and application in lists using forEach, filter, map, count, and sortedBy."
 ---
 ## General
