@@ -1,3 +1,4 @@
+---
 date: 2026-12-27 
 title: "Introduction to Kotlin"
 group: "Kotlin"
@@ -5,8 +6,9 @@ sorts: 1
 terms: "programming"
 owner: "Firsya Faridah"
 description: "An introduction to the Kotlin programming language and its first program."
+---
 
-*General
+## General
 Kotlin adalah bahasa pemrograman modern yang sedang banyak diminati.
 Penggunaannya antara lain untuk membuat aplikasi Android dan program yang berjalan di server.
 Langkah awal mempelajarinya adalah membuat program yang menampilkan tulisan ke layar. Di program tersebut:
@@ -14,7 +16,7 @@ Langkah awal mempelajarinya adalah membuat program yang menampilkan tulisan ke l
 - {} membungkus perintah milih main.
 - println() menampilkan teks, lalu pindah ke baris baru.
 
-*Contoh dari w3school
+## Contoh dari w3school
 1. Hello World 
 fun main() {
     println("Hello World")
@@ -25,12 +27,12 @@ Hello World
 
 Contoh pertama di beranda: menampilkan teks ke layar.
 
-*Attribute
+## Attribute
 -Ekstensi file: .kt
 -Titik awal program: fun main()
 -Tingkat materi: pemula 
 
-*Example
+## Example
 1. Code snippet 1: Menyapa pengguna
 fun main() {
     println("Halo, selamat datang!")
@@ -87,20 +89,20 @@ Belajar Kotlin
 
 print() tidak pindah baris, berbeda dengan println()
 
-*Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus terhadap keamanan dan privasi dari materi ini.
 
-*Tecnical Summary
+## Tecnical Summary
 - Kode Kotlin dikompilasi sebelum dijalankan
 - println() menambah baris baru, print() tidak 
 
-*Spesifications
+## Spesifications
 Tidak ada spesifikasi teknis khusus. 
 
-*Compability
-- Kotlin/JVM: Didukung 
-- Android: Didukung
-- Kotlin/JS: Didukung
-- Kotlin/Native: Didukung
+## Compability
+| Kotlin/JVM | Didukung |
+| Android | Didukung |
+| Kotlin/JS | Didukung |
+| Kotlin/Native | Didukung |
 
-Reference: W3Schools. (n.d.). *Kotlin tutorial*. https://www.w3schools.com/kotlin/index.php
+## Reference: W3Schools. (n.d.). *Kotlin tutorial*. https://www.w3schools.com/kotlin/index.php
