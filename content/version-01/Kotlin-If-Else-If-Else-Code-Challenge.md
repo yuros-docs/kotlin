@@ -31,7 +31,7 @@ Pada Code Challenge, kita berlatih mengambil keputusan dengan if dan else, yaitu
 
 Bentuk umum:
 
-kotlin
+```kotlin
 if (kondisi1) {
     // kondisi1 benar
 } else if (kondisi2) {
@@ -39,32 +39,32 @@ if (kondisi1) {
 } else {
     // keduanya salah
 }
-
+```
 
 ### code snipet 1
 
 If sederhana.
 
-kotlin
+```kotlin
 fun main() {
     val saldo = 20000
     if (saldo >= 15000) {
         println("Saldo cukup")
     }
 }
-
+```
 
 Output:
 
-
+```
 Saldo cukup
-
+```
 
 ### code snipet 2
 
 Cek umur (sesuai tema Code Challenge).
 
-kotlin
+```kotlin
 fun main() {
     val umur = 16
     if (umur >= 18) {
@@ -73,19 +73,19 @@ fun main() {
         println("Not allowed")
     }
 }
-
+```
 
 Output:
 
-
+```
 Not allowed
-
+```
 
 ### code snipet 3
 
 Else if.
 
-kotlin
+```kotlin
 fun main() {
     val baterai = 35
     if (baterai >= 80) {
@@ -96,19 +96,19 @@ fun main() {
         println("Segera isi daya")
     }
 }
-
+```
 
 Output:
 
-
+```
 Baterai cukup
-
+```
 
 ### code snipet 4
 
 If sebagai ekspresi.
 
-kotlin
+```kotlin
 fun main() {
     val belanja = 75000
     val ongkir = if (belanja >= 50000) {
@@ -118,31 +118,31 @@ fun main() {
     }
     println("Total: Rp${belanja + ongkir}")
 }
-
+```
 
 Output:
 
-
+```
 Total: Rp75000
-
+```
 
 ### code snipet 5
 
 Ekspresi tanpa kurung kurawal.
 
-kotlin
+```kotlin
 fun main() {
     val suhu = 31
     val cuaca = if (suhu > 30) "Panas" else "Sejuk"
     println(cuaca)
 }
-
+```
 
 Output:
 
-
+```
 Panas
-
+```
 
 ## Security and Privacy
 
@@ -152,6 +152,15 @@ Halaman referensi tidak membahas dampak khusus terhadap keamanan dan privasi.
 
 - if dan else ditulis dengan huruf kecil. If atau IF menyebabkan error.
 - if sebagai ekspresi harus disertai else.
+
+## Spesifications
+
+| Item | Keterangan |
+|---|---|
+| Bahasa | Kotlin |
+| Kata kunci | `if`, `else`, `else if` |
+| Penulisan | Huruf kecil |
+| Sebagai ekspresi | `else` wajib ada |
 
 ## Compability
 
