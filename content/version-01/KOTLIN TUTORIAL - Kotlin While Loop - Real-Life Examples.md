@@ -6,13 +6,14 @@ sorts: 2
 terms: "programming"
 owner: "[Firsya Faridah]"
 description: "Arithmetic, assignment, comparison, and logical operators in Kotlin."
+---
 
-*General
+## General
 while menjalankan sekumpulan perintah berulang-ulang selama kondisinya masih
 true. Supaya perulangan bisa berhenti, ada nilai di dalamnya yang harus berubah 
 menuju kondisi false.
 
-*Contoh dari w3school
+## Contoh dari w3school
 Logika dan angkanya mengikuti halaman sumber, sedangkan nama variabel, teks, dan penjelasannya ditulis ulang.
 fun main() {
     var hitung = 5
@@ -33,12 +34,12 @@ Mulai!
 
 Angka di cetak lalu dikurangi 1 sampai nilainya tidak lagi lebih dari 0. 
 
-*Attribute
+## Attribute
 - Prasyarat: variabel dan operator
 - Jenis materi: penerapan perulangan
 - Tingkat materi: pemula
 
-*Example
+## Example
 1. Code snippet 1: Mengisi baterai
 fun main() {
     var baterai = 20 
@@ -120,21 +121,21 @@ Total: 55
 
 Menjumlahkan angka 1 sampai 10
 
-*Security and Privacy
+## Security and Privacy
 Perulangan yang kodisinya tidak pernah false akan berjalan terus dan menghabiskan 
 sumber daya peringkat 
 
-*Technical Summary
+## Technical Summary
 - Kondisi dicek sebelum setiap putaran
 - Nilai dalam kondisi harus berubah di dalam perulangan 
 
-*Spesifications
+## Spesifications
 Tidak ada spesifikasi teknis khusus
 
-*Compability
+## Compability
 - Kotlin/JVM: Didukung
 - Android: Didukung
 - Kotlin/JS: Didukung
 - Kotlin/Native: Didukung
 
-Reference: W3Schools. (n.d.). *Kotlin while loop real-life examples*. https://www.w3schools.com/kotlin/kotlin_while_loop_reallife.php
+## Reference: W3Schools. (n.d.). *Kotlin while loop real-life examples*. https://www.w3schools.com/kotlin/kotlin_while_loop_reallife.php
