@@ -3,9 +3,9 @@ date: 2026-12-29T02:37:00+07:00
 title: "Kotlin Comments"
 group: "Kotlin"
 sorts: 8
-terms: "programing"
+terms: "programming"
 owner: Pajrian Dzaky Ramadhan
-description: "Guide to using single-line (//) and multi-line (/* */) comments in Kotlin with practical code examples."
+description: "panduan komentar satu baris (//) dan banyak baris (/* */) di Kotlin beserta contoh kode"
 ---
 ## General
 Komentar adalah catatan di dalam kode untuk menjelaskan maksud program agar lebih mudah dibaca. Komentar juga bisa dipakai untuk menonaktifkan sementara sebagian kode saat mencoba cara lain.
@@ -62,7 +62,15 @@ Komentar diabaikan oleh kompiler sehingga tidak memengaruhi jalannya program.
 Tidak ada spesifikasi teknis khusus di halaman sumber.
  
 ## Compability
-Berlaku di Kotlin pada semua targetnya (JVM, Android, JavaScript, Native). Gaya `//` dan `/* */` juga dikenal di Java, C, dan JavaScript.
+ 
+| Teknologi | Kompatibilitas |
+|---|---|
+| Kotlin/JVM | Mendukung |
+| Android | Mendukung |
+| Kotlin/JS | Mendukung |
+| Kotlin/Native | Mendukung |
+| Java, C, JavaScript | Memakai gaya // dan /* */ yang sama |
  
 ## Reference
-W3Schools, *Kotlin Comments*: https://www.w3schools.com/kotlin/kotlin_comments.php
+ 
+- W3Schools. (n.d.). *Kotlin comments*. Retrieved December 29, 2026, from https://www.w3schools.com/kotlin/kotlin_comments.php
