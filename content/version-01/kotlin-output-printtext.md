@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 10:00:00 +0700
+date: 2026-12-27T10:00:00+0700
 title: Kotlin Output - Print Text
 group: Kotlin Tutorial
 sorts: 1
@@ -127,7 +127,7 @@ Hello World Belajar Kotlin
 3. Perbedaan
 
 Perbedaan keduanya terletak pada hasil tampilannya. `printIn()` akan membuat baris baru setelah menampilkan teks, sedangkan `print()` akan menampilkan teks secara berurutan dalam satu baris. Selain untuk menampilkan teks, kedua fungsi tersebut juga bisa digunakan untuk menampilkan angka dan hasil perhitungan matematika.
-## Specifications
+## Spesifications
 - Bahasa Pemrograman: Kotlin
 
 - Fungsi Output: `print()` dan `println()`
@@ -137,7 +137,7 @@ Perbedaan keduanya terletak pada hasil tampilannya. `printIn()` akan membuat bar
 - Library: Kotlin Standard Library
 
 - Tujuan Output: Konsol atau Standard output
-## Compatibility
+## Compability
 | Technology | Compatibillity |
 | :--- | :--- |
 | Kotlin/JVM | Supported |
