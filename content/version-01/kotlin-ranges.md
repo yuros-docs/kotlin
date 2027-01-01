@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 10:32:00 +0700
+date: 2026-12-27T10:32:00+0700
 title: Kotlin Ranges - Print Text
 group: Kotlin Tutorial
 sorts: 1
@@ -7,7 +7,6 @@ terms: programming, kotlin, ranges, range operator
 owner: Shofi Naqiyya Zahida
 description: About ranges value and operator in Kotlin
 ---
-
 ## General
 Kotlin Ranges alah fitur yang digunakan untuk membuat rentang nilai, baik berupa angka maupun huruf. Rentang ini biasanya digunakan bersama perulangan `for` untuk menampilkan nilai secara berurutan.
 
@@ -113,7 +112,7 @@ Output:
 Penggunaan Kotlin Ranges tidak secara langsung mengakses informasi pribadi, tetapi tetap perlu memperhatikan data yang diproses agar tidak menampilkan informasi sensitif.
 ## Technical Summary
 Kotlin Ranges memungkinkan program mengelola rentang nilai menggunakan operator `..` yang dapat dikombinasikan dengan perulangan dan kondisi untuk mengatur proses perulangan sesuai kebutuhan.
-## Specifications
+## Spesifications
 - Programming Language: Kotlin
 
 - Range Operator: `..`
@@ -125,7 +124,7 @@ Kotlin Ranges memungkinkan program mengelola rentang nilai menggunakan operator 
 - Main Function: `fun main()`
 
 - Output Functions: `print()` and `println`
-## Compatibility
+## Compability
 | Technology | Compatibillity |
 | :--- | :--- |
 | Kotlin/JVM | Supported |
